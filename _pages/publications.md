@@ -12,6 +12,7 @@ author_profile: true
 ## Submitted Papers 
 - <ins>Zhu, G.</ins>, <ins>Wang, H.</ins>, & **Ren, M.***  Directed Hypergraphs: Tensor Representation, Embedding Modeling, and Community Detection. [[arXiv](https://arxiv.org/abs/2611.29655)]
 - <ins>Zhu, G.</ins>, Zhang, S., & **Ren, M.*** Model-agnostic information transfer and fusion for classification with label noise. [[arXiv](https://arxiv.org/abs/2604.25845)]
+- <ins>Liyang Yang</ins>, Zhu, G.*, & **Ren, M.*** Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models.
 - **Ren, M.**, Zhang, Q., Zhang, S., & Ma, S. Gaussian graphical model-based hierarchical cancer heterogeneity analysis via integrating pathological imaging and omics data.
 - <ins>Zhang, F.</ins>, Zhang, S., Ma, S., & **Ren, M.**\* Subgroup analysis with double heterogeneity.
 - <ins>Wang, H.</ins>, **Ren, M.*** Subgroup-specific information transfer for heterogeneous single-cell gene regulatory networks
