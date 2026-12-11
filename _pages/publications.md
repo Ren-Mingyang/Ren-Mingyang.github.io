@@ -20,8 +20,8 @@ author_profile: true
 - Pi, P., **Ren, M.** \*, & Luo, S. \* High-dimensional Covariate-dependent Tensor Gaussian Graphical Models.
 
 ## Publications  
-- **Ren, M.**, Zhang, Q., Zhang, S., & Ma, S. (2027+). Gaussian graphical model-based hierarchical cancer heterogeneity analysis via integrating pathological imaging and omics data. *Science China Mathematics*, In press.
-- **Ren, M.**, He, X., & Wang, J. (2027+). Local structural transfer learning of non-Gaussian DAG and its application to multi-source cancer gene regulatory networks. *Annals of Applied Statistics*, In press. [[arXiv](https://arxiv.org/abs/2310.10239)]
+- **Ren, M.**, Zhang, Q., Zhang, S., & Ma, S. (2027). Gaussian graphical model-based hierarchical cancer heterogeneity analysis via integrating pathological imaging and omics data. *Science China Mathematics*, In press.
+- **Ren, M.**, He, X., & Wang, J. (2027). Local structural transfer learning of non-Gaussian DAG and its application to multi-source cancer gene regulatory networks. *Annals of Applied Statistics*, In press. [[arXiv](https://arxiv.org/abs/2310.10239)]
 - <ins>Li, X.</ins>, Zhang, S., **Ren, M.** \*, & Zhang, Q. \* (2026). Integrative learning of linear non-Gaussian directed acyclic graphs with application on multi-source gene regulatory network analysis. *Annals of Applied Statistics*, 20(1), 46-67. [[Article](https://doi.org/10.1214/25-AOAS2116)] [[Codes](https://github.com/Ren-Mingyang/IntegrativeDAG)]
 - <ins>Li, C.</ins>, Ma, H., & **Ren, M.**\* (2026).  Local transfer learning for Gaussian graphical model-based heterogeneity analysis. *Bioinformatics*, 42(2). [[Article](https://doi.org/10.1093/bioinformatics/btag057)] [[Codes](https://github.com/Ren-Mingyang/LtransHeteroGGM)]
 - Zhang, Q., Zhou, J., & **Ren, M.*** (2025). Network embedding-based directed community detection with unknown community number. *Journal of Computational and Graphical Statistics*, 34(3), 812-823. [[Article & Codes](https://doi.org/10.1080/10618600.2024.2409789)]     
