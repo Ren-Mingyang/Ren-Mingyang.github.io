@@ -10,7 +10,7 @@ author_profile: true
 (* corresponding author, \# co-first author, <ins>underline</ins> indicates a (co-)supervised student)
 - - -
 ## Submitted Papers 
-- <ins>Zhu, G.</ins>, <ins>Wang, H.</ins>, & **Ren, M.***  Directed Hypergraphs: Tensor Representation, Embedding Modeling, and Community Detection. [[arXiv](https://arxiv.org/abs/2611.29655)]
+- <ins>Zhu, G.</ins>, <ins>Wang, H.</ins>, & **Ren, M.***  Directed Hypergraphs: Tensor Representation, Embedding Modeling, and Community Detection. [[arXiv](https://arxiv.org/abs/2611.29655)] (We converted the CSCN dataset into [CSCN Atlas](https://cscn-atlas.github.io/#map), an interactive visualization of coauthorship and citation patterns)
 - <ins>Zhu, G.</ins>, Zhang, S., & **Ren, M.*** Model-agnostic information transfer and fusion for classification with label noise. [[arXiv](https://arxiv.org/abs/2604.25845)]
 - Nie R., Wang M., Zhang S., **Ren, M.** \*, Zhu, G. \* Cross-Order Information-Guided Estimation for Non-Uniform Hypergraphs. [[arXiv](https://arxiv.org/abs/2611.32430)]
 - <ins>Liyang Yang</ins>, Zhu, G.*, & **Ren, M.** \* Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models.
