@@ -13,7 +13,7 @@ author_profile: true
 - <ins>Zhu, G.</ins>, <ins>Wang, H.</ins>, & **Ren, M.***  Directed Hypergraphs: Tensor Representation, Embedding Modeling, and Community Detection. [[arXiv](https://arxiv.org/abs/2611.29655)] (We converted the CSCN dataset into [CSCN Atlas](https://cscn-atlas.github.io/#map), an interactive visualization of coauthorship and citation patterns)
 - <ins>Zhu, G.</ins>, Zhang, S., & **Ren, M.*** Model-agnostic information transfer and fusion for classification with label noise. [[arXiv](https://arxiv.org/abs/2604.25845)]
 - Nie R., Wang M., Zhang S., **Ren, M.** \*, Zhu, G. \* Cross-Order Information-Guided Estimation for Non-Uniform Hypergraphs. [[arXiv](https://arxiv.org/abs/2611.32430)]
-- <ins>Liyang Yang</ins>, Zhu, G.*, & **Ren, M.** \* Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models.
+- <ins>Liyang Yang</ins>, Zhu, G.*, & **Ren, M.** \* Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models. [[arXiv](https://arxiv.org/abs/2612.40557)] 
 - <ins>Zhang, F.</ins>, Zhang, S., Ma, S., & **Ren, M.**\* Subgroup analysis with double heterogeneity.
 - <ins>Wang, H.</ins>, **Ren, M.** \* Subgroup-specific information transfer for heterogeneous single-cell gene regulatory networks
 - <ins>Liang, H.</ins>, **Ren, M.** \*, & Zhang, Q. \* Transfer learning for functional graphical models with application on multi-source brain functional connectivity analysis.
